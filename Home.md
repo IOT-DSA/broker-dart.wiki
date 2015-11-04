@@ -1,3 +1,5 @@
+# Configuring a Broker
+
 Brokers have multiple configuration options. Edit your `broker.json` file to configure it.
 
 | Key | Description | Default Value |
