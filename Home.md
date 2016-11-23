@@ -27,7 +27,7 @@ Upstream Objects are configured as follows. Note the name of the upstream object
 {
   "host": "0.0.0.0",
   "port": 8080,
-  "link_prefix": "broker-"
+  "link_prefix": "broker-",
   "upstream": {
     "far-broker": {
       "name": "myBroker",
